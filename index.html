@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ivyrains12345 | Aspiring Software Developer</title>
+<meta name="description" content="Portfolio of ivyrains12345, a programming student at IYF Weekend Academy and an aspiring software developer.">
+<style>
+  :root {
+    --bg: #f2f7f5;
+    --ink: #13261f;
+    --muted: #52665e;
+    --line: #cfddd7;
+    --accent: #0f7a5c;
+    --accent-ink: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1a16;
+      --ink: #e6f1ec;
+      --muted: #9bb0a7;
+      --line: #223830;
+      --accent: #5ed3a8;
+      --accent-ink: #0f1a16;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 20px 64px; }
+  header.top {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 8px 16px; padding: 20px 0; border-bottom: 1px solid var(--line);
+  }
+  header.top strong { font-size: 1rem; }
+  nav { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 0.92rem; }
+  nav a:hover { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+  .hero { padding: 64px 0 40px; }
+  .hero .hello { color: var(--accent); font-weight: 600; margin: 0 0 8px; }
+  .hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.2rem, 10vw, 3.8rem);
+    line-height: 1.1; margin: 0 0 16px; font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+  .hero p.lead { font-size: 1.2rem; max-width: 32em; margin: 0 0 24px; }
+  .btn {
+    display: inline-block; padding: 12px 20px; border-radius: 8px;
+    background: var(--accent); color: var(--accent-ink);
+    text-decoration: none; font-weight: 600; margin: 0 10px 10px 0;
+  }
+  .btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+
+  section { padding: 36px 0; border-top: 1px solid var(--line); }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.6rem; margin: 0 0 16px; }
+  section p { margin: 0 0 12px; }
+
+  .skills { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+  .skills li { border: 1px solid var(--line); border-radius: 999px; padding: 4px 16px; font-size: 0.95rem; }
+
+  .project { padding: 6px 0; }
+  .project h3 { margin: 0 0 4px; font-size: 1.1rem; }
+  .project p { margin: 0 0 8px; color: var(--muted); }
+  .stack { font-size: 0.88rem; color: var(--muted); }
+  .project a, .contact a { color: var(--accent); font-weight: 600; }
+
+  .field { display: flex; flex-direction: column; margin-bottom: 14px; }
+  .field label { font-size: 0.9rem; font-weight: 600; margin-bottom: 6px; }
+  .field input, .field textarea {
+    width: 100%; padding: 12px; font: inherit; color: var(--ink);
+    background: transparent; border: 1px solid var(--line); border-radius: 8px;
+  }
+  .field input:focus, .field textarea:focus { outline: 3px solid var(--accent); outline-offset: 1px; }
+  button.btn { border: 0; font: inherit; font-weight: 600; cursor: pointer; width: 100%; }
+  .direct { margin-top: 20px; color: var(--muted); }
+
+  footer { color: var(--muted); font-size: 0.88rem; padding-top: 24px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <strong>ivyrains12345</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <p class="hello">Hello, I’m</p>
+      <h1>ivyrains12345</h1>
+      <p class="lead">A programming student at IYF Weekend Academy and an aspiring software developer.</p>
+      <a class="btn" href="#projects">See my project</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I’m a programming student at IYF Weekend Academy. I’m working towards becoming a software developer, and I enjoy building web pages and apps that people can use.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills" aria-label="Skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="project">
+        <h3>RentSmart housing</h3>
+        <p>A rental housing web app that helps people find homes that match their location and budget.</p>
+        <p class="stack">React, HTML, CSS, JavaScript</p>
+        <a href="https://github.com/ivyrains12345">See my work on GitHub</a>
+      </article>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Send message</h2>
+      <p>Want to work together or just say hello? Fill in the form and your email app will open with the message ready to send.</p>
+      <form id="contact-form">
+        <div class="field">
+          <label for="c-name">Your name</label>
+          <input id="c-name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="c-email">Email</label>
+          <input id="c-email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="c-topic">Topic</label>
+          <input id="c-topic" type="text" required>
+        </div>
+        <div class="field">
+          <label for="c-message">Message</label>
+          <textarea id="c-message" rows="4" required></textarea>
+        </div>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+      <p class="direct">Or email me directly: <a href="mailto:ivybaraza1@gmail.com">ivybaraza1@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>© 2026 ivyrains12345</footer>
+</div>
+<script>
+  document.getElementById('contact-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('c-name').value.trim();
+    var email = document.getElementById('c-email').value.trim();
+    var topic = document.getElementById('c-topic').value.trim();
+    var message = document.getElementById('c-message').value.trim();
+    var body = 'Name: ' + name + '\nEmail: ' + email + '\n\n' + message;
+    window.location.href = 'mailto:ivybaraza1@gmail.com?subject=' + encodeURIComponent(topic) + '&body=' + encodeURIComponent(body);
+  });
+</script>
+</body>
+                                                         </html>
