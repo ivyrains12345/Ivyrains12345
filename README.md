@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Ivy Rains 👋
 
-<!--
-**ivyrains12345/Ivyrains12345** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Full-Stack Developer 💻
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm Ivy Rains, a passionate developer interested in technology, web development, and building creative digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me 👩‍💻
+
+- 🌱 I'm continuously learning and improving my development skills.
+- 💻 Interested in frontend and backend development.
+- 🚀 Passionate about building responsive and user-friendly websites.
+- 🎯 My goal is to become a skilled software developer.
+- 🤝 Open to collaboration, learning, and exciting opportunities.
+
+## Technical Skills 🛠️
+
+### Frontend Development
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+
+### Backend Development
+- Node.js
+- Express.js
+
+### Tools and Technologies
+- Git
+- GitHub
+- Visual Studio Code
+
+## Projects 🚀
+
+- **Personal Portfolio Website:** Showcasing my skills, projects, and experience.
+- **Web Applications:** Building interactive and responsive applications.
+- **Creative Projects:** Exploring ideas and developing practical digital solutions.
+
+## Connect With Me 🌐
+
+- **GitHub:** [Ivy Rains](https://github.com/ivyrains12345)
+- **Email:**  (ivybaraza1@gmail.com)
+
+## Developer's Motto 💜
+
+> Dream it. Build it. Improve it. Repeat.
+
+---
+
+⭐ Thank you for visiting my GitHub profile!## Hi there 👋
+
